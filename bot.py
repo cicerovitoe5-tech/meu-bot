@@ -1,8 +1,8 @@
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import ApplicationBuilder, CommandHandler, CallbackQueryHandler, MessageHandler, filters, ContextTypes
 
-# ===== COLOQUE SEUS DADOS AQUI =====
-TOKEN= "9141305502:AAFSD8oW25VIhUsEWTeQeTZ5pXlCSiUP5B4"
+# ===== COLOQUE SEUS DADOS AQUI "
+TOKEN = "9141305502:AAFSD8oW25VIhUsEWTeQeTZ5pXlCSiUP5B4"
 ADMIN_ID = 9156951893
 LINK_GRUPO = "https://t.me/+OjjDu2HTflNlOTE5"
 
