@@ -2,14 +2,14 @@ from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import ApplicationBuilder, CommandHandler, CallbackQueryHandler, MessageHandler, filters, ContextTypes
 
 # ===== COLOQUE SEUS DADOS AQUI =====
-TOKEN= 9141305502:AAFSD8oW25VIhUsEWTeQeTZ5pXlCSiUP5B4
+TOKEN= "9141305502:AAFSD8oW25VIhUsEWTeQeTZ5pXlCSiUP5B4"
 ADMIN_ID = 9156951893
 LINK_GRUPO = "https://t.me/+OjjDu2HTflNlOTE5"
 
 # Links do Pushin Pay - cola os 3 links que você criar lá
-LINK_7 = https://app.pushinpay.com.br/service/pay/a37a14c0-5b67-44fa-8f05-32c4f1e7a85d
-LINK_15 = https://app.pushinpay.com.br/service/pay/a37a1502-4ce5-4193-b802-cf045ed4d40f
-LINK_VITALICIO = https://app.pushinpay.com.br/service/pay/a37a1554-4922-446d-9aac-351fde1869cd
+LINK_7 = "https://app.pushinpay.com.br/service/pay/a37a14c0-5b67-44fa-8f05-32c4f1e7a85d"
+LINK_15 = "https://app.pushinpay.com.br/service/pay/a37a1502-4ce5-4193-b802-cf045ed4d40f"
+LINK_VITALICIO = "https://app.pushinpay.com.br/service/pay/a37a1554-4922-446d-9aac-351fde1869cd"
 # ===================================
 
 esperando_comprovante = {}
